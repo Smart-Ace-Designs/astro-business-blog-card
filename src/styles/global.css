@@ -1,11 +1,13 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-lato);
+  --font-poppins: var(--font-poppins);
+}
+
 @theme {
   --color-theme-light-gray: #f2f5f9;
   --color-theme-pure-white: #ffffff;
   --color-theme-black: #111729;
   --color-theme-dark-gray: #4a5567;
-
-  --font-poppins: "Poppins", "sans-serif";
-  --font-lato: "Lato", "sans-serif";
 }
