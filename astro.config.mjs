@@ -21,15 +21,15 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Lato",
+      provider: fontProviders.google(),
       cssVariable: "--font-lato",
       weights: [400, 700],
       styles: ["normal"],
     },
     {
-      provider: fontProviders.google(),
       name: "Poppins",
+      provider: fontProviders.google(),
       cssVariable: "--font-poppins",
       weights: [500],
       styles: ["normal"],
